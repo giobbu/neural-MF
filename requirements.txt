@@ -1,7 +1,7 @@
 pydantic==2.9.1
 pydantic-settings==2.9.1
 pandas==2.2.3
-keras==3.9.2
+keras==3.13.2
 tensorflow==2.16.2
 numpy==1.26.4
 matplotlib==3.9.2
